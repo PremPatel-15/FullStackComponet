@@ -1,0 +1,13 @@
+.dimensions img {
+    height: 100vh;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    text-align: center;
+    color: black;
+    font-weight: 900;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 25px;
+    width: 20em;
+}
